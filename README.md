@@ -23,9 +23,9 @@ How to reproduce (quick)
 
 
 Notes
-- The queries are written in MySQL-compatible SQL (DATE_FORMAT, WEEK). If you use PostgreSQL, I can convert queries to Postgres syntax (to_char, date_trunc, extract).
+- The queries are written in MySQL-compatible SQL (DATE_FORMAT, WEEK). 
 - I used COALESCE where appropriate to avoid NULL propagation (payments, return dates, etc.).
-- Replace placeholder references in docs/ with the actual figures after you run the scripts (I can help craft the executive summary once you provide numbers).
+
 
 Contact
 - Email: shafaqzaman012@gmail.com
